@@ -5,4 +5,6 @@
 5. A user can access only to it's own dates.
 6. Build up the database in docker
 7. Edit database [based on this](https://github.com/barnabashub/Dates2Remember/wiki/Database-design)
-8. Add google authentication
+8. Universal date request for all of user's saved dates, that it can see, what will be the next big day.
+9. Add google authentication
+10. Integration with google calendar.
